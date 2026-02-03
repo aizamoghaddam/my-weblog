@@ -1,0 +1,7 @@
+.env
+venv
+.venv
+db.sqllite
+media
+db.sqlite3
+.idea
